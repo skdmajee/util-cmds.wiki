@@ -23,4 +23,5 @@ sudo ./VBoxLinuxAdditions.run
 mkdir -p /mnt/xyz
 sudo mount -t vboxsf -o UID=$UID,gid=$(id -g) yz /mnt/xyz
 ```
-
+# Useful Links.
+https://help.ubuntu.com/community/VirtualBox/SharedFolders
