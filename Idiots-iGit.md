@@ -35,4 +35,15 @@ Sometimes there could be conflict or your buddy may have checked in before you, 
 git pull
 
 ```
+if you want to ignore all local changes then,
+```
+git reset --hard HEAD
+git pull
+
+If there are local untracked files that you want to ignore,
+
+git clear -xdf
+```
+
+```
 make sure to merge any conflicts and then again push
